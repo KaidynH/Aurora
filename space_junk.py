@@ -39,11 +39,11 @@ class junk(pygame.sprite.Sprite):
         if self.spawn == "left":
             self.run = random.randint(run_min, run_max)
             self.rect.x = 0
-            self.rect.y = random.randint(0, 350)
+            self.rect.y = random.randint(0, 200)
         elif self.spawn == "right":
             self.run = -random.randint(run_min, run_max)
             self.rect.x = 600-self.size
-            self.rect.y = random.randint(0,350)
+            self.rect.y = random.randint(0,200)
         else:
             self.run = random.randint(-run_max, run_max)
             self.rect.x = random.randint(0, 600-self.size)

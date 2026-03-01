@@ -8,7 +8,7 @@ from stars import star
 
 # Pygame setup
 WIDTH = 600
-HEIGHT = 1200
+HEIGHT = 800
 pygame.init()
 SCREEN = pygame.display.set_mode((WIDTH, HEIGHT))
 SCREEN.fill((150, 0, 200))
@@ -17,7 +17,7 @@ FPS = 30
 
 
 # Background
-background = pygame.sprite.Group(space_background(0), space_background(-HEIGHT))
+background = pygame.sprite.Group(space_background(0), space_background(-HEIGHT*2))
 
 # Player's ship
 player = ship()

@@ -14,7 +14,7 @@ class ship(pygame.sprite.Sprite):
 
         # Position and movement variables
         self.rect.centerx = 300
-        self.rect.y = 1200 - self.size - 10
+        self.rect.y = 800 - self.size - 10
         self.speed = 10
 
         # Shooting cooldown timer
@@ -63,8 +63,8 @@ class ship(pygame.sprite.Sprite):
     def update(self, screen):
         # Draw health bar
         # Black rectangle under a colored rectangle that gets smaller and turns from green to red as the health goes down
-        pygame.draw.rect(screen, (0, 0, 0), (10, 1145, 110, 35))
-        pygame.draw.rect(screen, ((100-self.health)*2.55,self.health*2.55, 0), (15, 1150, self.health, 25))
+        pygame.draw.rect(screen, (0, 0, 0), (10, 745, 110, 35))
+        pygame.draw.rect(screen, ((100-self.health)*2.55,self.health*2.55, 0), (15, 750, self.health, 25))
 
         # Draw image to screen
         screen.blit(self.image, self.rect)
